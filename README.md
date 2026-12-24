@@ -106,3 +106,15 @@ pip install -r requirements.txt
 
 ```bash
 python3 gateway_smart_home.py
+## Team
+```
+This project was built by:
+
+- Ali Allouf ([@aliallouf](https://github.com/aliallouf))
+- Aurelio Benvenuto
+- Rama Mhalla
+
+## Dataset and training
+
+- Data: [Smart Home Dataset with Weather Information](https://www.kaggle.com/datasets/taranvee/smart-home-dataset-with-weather-information) (Kaggle)
+- Model training code: [energy-consumption-prediction-lstm](https://github.com/aliallouf/energy-consumption-prediction-lstm)
